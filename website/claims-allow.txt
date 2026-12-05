@@ -1,0 +1,8 @@
+# Structural numbers that are not measurements: chart axis ticks, the paper's publication year, the package version and the CC BY license version.
+0
+0.10
+0.20
+2017
+1.0
+0.00
+4.0

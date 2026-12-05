@@ -1,0 +1,4 @@
+{"step": 1000, "success": 0.0, "reward0_fraction": 0.0693359375, "wall_s": 1.77}
+{"step": 2000, "success": 0.0, "reward0_fraction": 0.0615234375, "wall_s": 4.21}
+{"step": 3000, "success": 0.0, "reward0_fraction": 0.0673828125, "wall_s": 6.58}
+{"step": 4000, "success": 0.0, "reward0_fraction": 0.06640625, "wall_s": 8.28}

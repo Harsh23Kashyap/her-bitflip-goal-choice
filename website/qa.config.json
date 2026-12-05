@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-099-bench"],
+  "steps": [
+    {"name": "choose seed 105", "actions": [{"click": "[data-seed='105']"}], "expect": [{"text": ["#seed-summary", "\\+0\\.214"]}, {"text": ["#evidence-cap", "Seed 105"]}]},
+    {"name": "compare with seed 102", "actions": [{"select": ["#compare", "102"]}], "expect": [{"text": ["#compare-out", "Seed 102 beside seed 105"]}]},
+    {"name": "step through checkpoints", "actions": [{"click": "#play"}, {"wait": 1400}, {"click": "#pause"}], "expect": [{"text": ["#playstate", "paused"]}, {"text": ["#step-readout", "Checkpoint at"]}]},
+    {"name": "open the application disclosure", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#motion-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "[data-seed='103']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 12
+}

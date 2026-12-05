@@ -1,0 +1,354 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "At n = 16 and k = 1, relabeling with a later state of the episode (future) raised mean greedy success over 10 checkpoints by +0.137 against relabeling with the last state (final), averaged over 7 seed pairs.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/mean_diff",
+    "results/extension-validation.json#/recomputed/primary_endpoint",
+    "results/rerun.json#/primary_endpoint"
+   ],
+   "display_values": [
+    "16",
+    "1",
+    "10",
+    "+0.137",
+    "7"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "All 7 paired differences are positive, from +0.092 to +0.214.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/pairs_detail",
+    "results/extension-validation.json#/recomputed/per_seed_d"
+   ],
+   "display_values": [
+    "7",
+    "+0.092",
+    "+0.214"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The 95% paired t-interval is +0.09998 to +0.175; its lower end is 0.00002 under the +0.10 target, so these 7 pairs do not rule out an effect just below +0.10.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/ci95",
+    "results/extension-validation.json#/recomputed",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "95",
+    "+0.09998",
+    "+0.175",
+    "0.00002",
+    "+0.10",
+    "7"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Exact two-sided sign-flip p = 2/128 = 0.016, and 7 of 7 pairs are discordant, above the floor of 5.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/sign_flip_p",
+    "results/extension-analysis.json#/discordant_pairs",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "2",
+    "128",
+    "0.016",
+    "7",
+    "5"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Control, final with k = 1: per-run endpoint 0.506 to 0.604 over 7 runs; future with k = 1: 0.648 to 0.738 over 7 runs.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/pairs_detail",
+    "results/extension-validation.json#/recomputed/per_run_endpoint"
+   ],
+   "display_values": [
+    "1",
+    "0.506",
+    "0.604",
+    "7",
+    "0.648",
+    "0.738"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The mechanism check held in 7 of 7 seeds: the mean share of reward-0 transitions in a 1,024-transition replay sample was 0.157 to 0.163 under future and 0.066 to 0.077 under final.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/pairs_detail",
+    "results/extension-analysis.json#/mechanism_check_all_seeds"
+   ],
+   "display_values": [
+    "7",
+    "0",
+    "1,024",
+    "0.157",
+    "0.163",
+    "0.066",
+    "0.077"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "A validator written separately, importing no producer code, passed 145 of 145 checks and rejected 15 of 15 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/checks_passed",
+    "results/extension-validation.json#/corruption_tests_rejected",
+    "validate/validate_extension.py"
+   ],
+   "display_values": [
+    "145",
+    "15"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A clean rerun from a copy of the sealed files gave 14 of 14 runs identical at all 10 checkpoints, a largest endpoint difference of 0.0 against a tolerance of 0.02, and the same verdict.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/exact",
+    "results/rerun.json#/tolerances",
+    "results/rerun.json#/verdict"
+   ],
+   "display_values": [
+    "14",
+    "10",
+    "0.0",
+    "0.02"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "14 of 14 runs exited 0 and none timed out.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-run.json#/failed_runs",
+    "results/extension-run.json#/exit_code"
+   ],
+   "display_values": [
+    "14",
+    "0"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "At 50,000 steps both arms are near the ceiling: success 0.94 to 1.00 under final and 0.98 to 1.00 under future, paired difference -0.02 to +0.06 (mean +0.02) over 7 pairs, from a print-only read of the stored progress logs with no stored script.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/extension"
+   ],
+   "display_values": [
+    "50,000",
+    "0.94",
+    "1.00",
+    "0.98",
+    "-0.02",
+    "+0.06",
+    "+0.02",
+    "7"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The result covers n = 16, k = 1, 50,000 steps per run and one DQN configuration in Stable-Baselines3 2.9.2; if bit-flipping used the paper's full DDPG schedule, this budget is about 1/50 of it.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md",
+    "BASELINE_FIDELITY.md",
+    "environment/uv.lock"
+   ],
+   "display_values": [
+    "16",
+    "1",
+    "50,000",
+    "2.9.2",
+    "1/50"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The minimum detectable effect of 0.090 rests on an assumed per-run SD floor of 0.05; the observed SD of the paired differences was 0.040.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/dev/discriminating-power.json",
+    "results/extension-analysis.json#/sd_diff"
+   ],
+   "display_values": [
+    "0.090",
+    "0.05",
+    "0.040"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Later work was not searched, so this comparison may already be published.",
+   "label": "unrun",
+   "evidence": [
+    "GAP.md"
+   ],
+   "display_values": []
+  },
+  {
+   "id": "C14",
+   "text": "Reproduction on 2 development seeds outside the cohort (9001 and 9002) at n = 16 and 50,000 steps: DQN without HER ended at 0.00 success, 0 of 50 evaluation episodes at every checkpoint, and DQN with HER (final, k = 1) ended at 1.00 and 0.96. The paper reports that DQN without HER solves the task only for n ≤ 13 and DQN with HER for n up to 50 (Section 3.1, Figure 1).",
+   "label": "actual local execution",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/baseline-dev/n16-none-k1-s9001/progress.jsonl",
+    "results/baseline-dev/n16-final-k1-s9001/progress.jsonl",
+    "results/baseline-dev/n16-final-k1-s9002/progress.jsonl",
+    "SOURCES.md"
+   ],
+   "display_values": [
+    "2",
+    "9001",
+    "9002",
+    "16",
+    "50,000",
+    "0.00",
+    "0",
+    "50",
+    "1",
+    "1.00",
+    "0.96",
+    "13",
+    "3.1"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Per cohort seed, each arm's endpoint (mean greedy success over the 10 checkpoints), the paired difference future minus final, and each arm's mean reward-0 share (final, then future): seed 101: final 0.584, future 0.738, difference +0.154, reward-0 share 0.077 and 0.158; seed 102: final 0.588, future 0.680, difference +0.092, reward-0 share 0.066 and 0.157; seed 103: final 0.544, future 0.648, difference +0.104, reward-0 share 0.073 and 0.160; seed 104: final 0.604, future 0.728, difference +0.124, reward-0 share 0.073 and 0.161; seed 105: final 0.506, future 0.720, difference +0.214, reward-0 share 0.072 and 0.157; seed 106: final 0.556, future 0.706, difference +0.150, reward-0 share 0.071 and 0.163; seed 107: final 0.560, future 0.684, difference +0.124, reward-0 share 0.075 and 0.157.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/pairs_detail",
+    "results/extension-validation.json#/recomputed/per_run_endpoint",
+    "results/extension-validation.json#/recomputed/per_seed_d"
+   ],
+   "display_values": [
+    "101",
+    "0.584",
+    "0.738",
+    "+0.154",
+    "0.077",
+    "0.158",
+    "102",
+    "0.588",
+    "0.680",
+    "+0.092",
+    "0.066",
+    "0.157",
+    "103",
+    "0.544",
+    "0.648",
+    "+0.104",
+    "0.073",
+    "0.160",
+    "104",
+    "0.604",
+    "0.728",
+    "+0.124",
+    "0.073",
+    "0.161",
+    "105",
+    "0.506",
+    "0.720",
+    "+0.214",
+    "0.072",
+    "0.157",
+    "106",
+    "0.556",
+    "0.706",
+    "+0.150",
+    "0.071",
+    "0.163",
+    "107",
+    "0.560",
+    "0.684",
+    "+0.124",
+    "0.075",
+    "0.157",
+    "10"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "Greedy success at each of the 10 checkpoints (5,000 to 50,000 steps, 50 evaluation episodes at each) for the 14 cohort runs, as stored in results/extension/n16-*/progress.jsonl and recomputed by the validator; the values shown on the site are read from those files unchanged.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension",
+    "results/extension-validation.json#/inputs"
+   ],
+   "display_values": [
+    "10",
+    "50",
+    "14",
+    "16",
+    "1",
+    "5,000",
+    "10,000",
+    "15,000",
+    "20,000",
+    "25,000",
+    "30,000",
+    "35,000",
+    "40,000",
+    "45,000",
+    "50,000",
+    "0.00",
+    "0.02",
+    "0.04",
+    "0.06",
+    "0.08",
+    "0.10",
+    "0.14",
+    "0.20",
+    "0.28",
+    "0.32",
+    "0.34",
+    "0.36",
+    "0.40",
+    "0.42",
+    "0.46",
+    "0.48",
+    "0.52",
+    "0.54",
+    "0.56",
+    "0.58",
+    "0.60",
+    "0.62",
+    "0.66",
+    "0.68",
+    "0.70",
+    "0.72",
+    "0.74",
+    "0.76",
+    "0.78",
+    "0.80",
+    "0.82",
+    "0.84",
+    "0.86",
+    "0.88",
+    "0.90",
+    "0.92",
+    "0.94",
+    "0.96",
+    "0.98",
+    "1.00"
+   ]
+  }
+ ]
+}

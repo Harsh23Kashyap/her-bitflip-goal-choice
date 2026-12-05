@@ -1,0 +1,68 @@
+{
+  "paper": {
+    "title": "Hindsight Experience Replay",
+    "version": "arXiv 1707.01495v3",
+    "url": "https://arxiv.org/abs/1707.01495v3",
+    "pdf_sha256": "89db330bb254d9c8818c61f2749cbe8f0535e8b487333409c5dc8cd8b3c89a04"
+  },
+  "depth": "express",
+  "pages_total": 15,
+  "pages_read": 10,
+  "pages_skimmed": 5,
+  "pages_read_list": [1, 2, 3, 4, 5, 9, 10, 11, 14, 15],
+  "pages_skimmed_list": [6, 7, 8, 12, 13],
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background (2.1 Reinforcement Learning, 2.2 DQN, 2.3 DDPG, 2.4 UVFA)",
+    "3 Hindsight Experience Replay (3.1 A motivating example, 3.2 Multi-goal RL, 3.3 Algorithm, Algorithm 1)",
+    "4 Experiments (section overview and the start of 4.1 Environments)",
+    "4.5 How many goals should we replay each trajectory with and how to choose them?",
+    "4.6 Deployment on a physical robot",
+    "5 Related work",
+    "6 Conclusions",
+    "Appendix A Experiment details",
+    "Appendix B Deployment on the physical robot"
+  ],
+  "sections_skimmed": [
+    "4.1 Environments (rest: tasks, observations, actions)",
+    "4.2 Does HER improve performance?",
+    "4.3 Does HER improve performance even if there is only one goal we care about?",
+    "4.4 How does HER interact with reward shaping?",
+    "References"
+  ],
+  "figures_total": 7,
+  "tables_total": 0,
+  "figures_inspected": [
+    "Figure 1 (bit-flipping, page 3): rendered as a 150 dpi page image and read; this is the reproduced result"
+  ],
+  "figures_not_inspected_as_images": [
+    "Figures 2 to 7 (manipulation tasks, learning curves, shaped reward, goal-strategy ablation, physical robot): captions and axis labels read from text extraction only; not part of the reproduced result"
+  ],
+  "code": {
+    "repo": "https://github.com/DLR-RM/stable-baselines3",
+    "commit": "0cdcd200deef06b9ad0af72f6ddfb07c06c6df39",
+    "tag": "v2.9.2",
+    "license": "MIT",
+    "files_read": [
+      {"path": "LICENSE", "lines": 21},
+      {"path": "stable_baselines3/common/envs/bit_flipping_env.py", "lines": 228, "ranges": "1-228 (render and close not read)"},
+      {"path": "stable_baselines3/her/goal_selection_strategy.py", "lines": 26},
+      {"path": "stable_baselines3/her/her_replay_buffer.py", "lines": 173, "ranges": "18-48, 186-247, 287-300, 320-385"}
+    ]
+  },
+  "excluded": [
+    {"path": "stable_baselines3/dqn/dqn.py", "reason": "standard DQN; read in the execution stage only for hyperparameter mapping"},
+    {"path": "stable_baselines3/her/her_replay_buffer.py lines 49-185, 248-286, 301-319, 386-408", "reason": "storage, pickling, real-sample and episode-truncation bookkeeping; not part of goal relabeling"},
+    {"path": "openai/baselines her/ (original authors' code)", "reason": "not used: TensorFlow 1 stack; license and code not checked in this session"}
+  ],
+  "open_questions": [
+    "Figure 1 states no seed count, no per-n training budget and no error bars; the paper does not say how 'final performance' was measured.",
+    "Section 3.1 describes replaying with the final state s_T plus the original goal (the final strategy, half of replayed transitions relabeled); the paper does not confirm this was the Figure 1 setting.",
+    "Appendix A says the other bit-flipping hyperparameters equal the DDPG ones (200 epochs of 50 cycles x 16 episodes, 40 optimization steps per cycle, batch 128, buffer 10^6, gamma 0.98, Adam learning rate 0.001, target decay 0.95); how exploration maps to DQN epsilon is not stated.",
+    "SB3 BitFlippingEnv fixes desired_goal to all ones; the paper samples the target state uniformly each episode. A goal-sampling subclass is needed.",
+    "SB3 ends an episode on success; the paper counts success at any timestep and applies gamma 0.98 to all transitions including episode ends. Whether the paper's episodes stop at success is not stated.",
+    "SB3 relabels goals at sampling time (her_ratio = 1 - 1/(k+1)); Algorithm 1 stores relabeled transitions. For k = 1 both give half relabeled data.",
+    "CPU throughput of SB3 DQN with HER on this laptop is unmeasured; the feasibility stage should time a short smoke run before fixing the budget."
+  ]
+}

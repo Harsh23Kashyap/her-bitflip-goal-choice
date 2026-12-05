@@ -1,0 +1,9 @@
+{
+ "slug": "study-099",
+ "institution": "University of California, Berkeley",
+ "area": "reinforcement learning: goal relabeling in hindsight experience replay",
+ "accent": "#3d8c9c",
+ "type_pairing": "Avenir Next headings and labels / Charter text / Menlo checkpoint cells and figures (system stacks)",
+ "archetype": "switch-register bench split: question, paper result and our finding beside one saved seed's two checkpoint registers, then the paper half beside our half under setting-named headings, then a seed bench with seed list, evidence register, compare picker, step-through and export, one seven-pair difference chart, then closed disclosures",
+ "signature": "checkpoint register: each run's 10 checkpoints drawn as a row of switch cells filled to its greedy success, final in graphite and future in lamp teal"
+}

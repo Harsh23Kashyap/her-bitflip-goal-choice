@@ -1,0 +1,2 @@
+{"pairs": 7, "mean_diff": 0.13742857142857148, "sd_diff": 0.04049220971519149, "ci95": [0.09997817434903485, 0.17487896850810813], "sign_flip_p": 0.015625, "discordant_pairs": 7, "mechanism_check_all_seeds": true, "verdict": "supported"}
+ 

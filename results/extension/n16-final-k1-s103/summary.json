@@ -1,0 +1,19 @@
+{
+ "n_bits": 16,
+ "strategy": "final",
+ "k": 1,
+ "seed": 103,
+ "steps": 50000,
+ "eval_every": 5000,
+ "eval_episodes": 50,
+ "final_success": 0.96,
+ "auc": 0.5439999999999999,
+ "reward0_fraction_final": 0.0771484375,
+ "wall_seconds": 24.89,
+ "versions": {
+  "stable_baselines3": "2.9.2",
+  "torch": "2.15.0",
+  "gymnasium": "1.4.0",
+  "numpy": "2.4.6"
+ }
+}

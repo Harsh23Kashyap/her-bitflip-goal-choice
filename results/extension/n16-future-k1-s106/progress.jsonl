@@ -1,0 +1,10 @@
+{"step": 5000, "success": 0.02, "reward0_fraction": 0.1123046875, "wall_s": 2.18}
+{"step": 10000, "success": 0.4, "reward0_fraction": 0.14453125, "wall_s": 4.75}
+{"step": 15000, "success": 0.54, "reward0_fraction": 0.1689453125, "wall_s": 7.4}
+{"step": 20000, "success": 0.7, "reward0_fraction": 0.15234375, "wall_s": 10.48}
+{"step": 25000, "success": 0.78, "reward0_fraction": 0.1826171875, "wall_s": 13.19}
+{"step": 30000, "success": 0.8, "reward0_fraction": 0.1640625, "wall_s": 15.81}
+{"step": 35000, "success": 0.88, "reward0_fraction": 0.1748046875, "wall_s": 19.93}
+{"step": 40000, "success": 0.98, "reward0_fraction": 0.1650390625, "wall_s": 22.94}
+{"step": 45000, "success": 0.98, "reward0_fraction": 0.1708984375, "wall_s": 25.63}
+{"step": 50000, "success": 0.98, "reward0_fraction": 0.1943359375, "wall_s": 28.27}

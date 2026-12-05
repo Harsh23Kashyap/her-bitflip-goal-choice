@@ -1,0 +1,22 @@
+{
+ "started": "2026-12-02T00:09:31+0530",
+ "finished": "2026-12-02T00:19:06+0530",
+ "copied_sealed_files": [
+  "PROTOCOL.md",
+  "environment/pyproject.toml",
+  "environment/uv.lock",
+  "scripts/analyze.py",
+  "scripts/common.py",
+  "scripts/run_extension.py",
+  "src/her_bitflip.py",
+  "tests/test_study.py"
+ ],
+ "child_env_added": {
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "PYTHONPYCACHEPREFIX": "./results/rerun-clean/no-pycache"
+ },
+ "copy_seal_changed": [],
+ "analysis_returncode": 0,
+ "analysis_stdout": "{\"pairs\": 7, \"mean_diff\": 0.13742857142857148, \"sd_diff\": 0.04049220971519149, \"ci95\": [0.09997817434903485, 0.17487896850810813], \"sign_flip_p\": 0.015625, \"discordant_pairs\": 7, \"mechanism_check_all_seeds\": true, \"verdict\": \"supported\"}\n",
+ "analysis_stderr": ""
+}

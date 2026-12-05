@@ -1,0 +1,14 @@
+{"run": "n16-final-k1-s101", "returncode": 0, "timed_out": false, "seconds": 27.542}
+{"run": "n16-future-k1-s101", "returncode": 0, "timed_out": false, "seconds": 27.097}
+{"run": "n16-final-k1-s102", "returncode": 0, "timed_out": false, "seconds": 26.822}
+{"run": "n16-future-k1-s102", "returncode": 0, "timed_out": false, "seconds": 27.469}
+{"run": "n16-final-k1-s103", "returncode": 0, "timed_out": false, "seconds": 28.053}
+{"run": "n16-future-k1-s103", "returncode": 0, "timed_out": false, "seconds": 29.852}
+{"run": "n16-final-k1-s104", "returncode": 0, "timed_out": false, "seconds": 28.728}
+{"run": "n16-future-k1-s104", "returncode": 0, "timed_out": false, "seconds": 29.344}
+{"run": "n16-final-k1-s105", "returncode": 0, "timed_out": false, "seconds": 30.6}
+{"run": "n16-future-k1-s105", "returncode": 0, "timed_out": false, "seconds": 30.465}
+{"run": "n16-final-k1-s106", "returncode": 0, "timed_out": false, "seconds": 34.061}
+{"run": "n16-future-k1-s106", "returncode": 0, "timed_out": false, "seconds": 33.093}
+{"run": "n16-final-k1-s107", "returncode": 0, "timed_out": false, "seconds": 28.313}
+{"run": "n16-future-k1-s107", "returncode": 0, "timed_out": false, "seconds": 30.537}

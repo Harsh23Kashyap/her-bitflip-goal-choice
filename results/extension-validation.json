@@ -1,0 +1,965 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/n16-final-k1-s101/progress.jsonl": "d91e9d2f2e012c4a63f09f250d5b6ce4c4d9dd78ee937c90ccd4adc64055931a",
+  "results/extension/n16-final-k1-s101/summary.json": "4f846ed79c8818708bb1db42eaec2f9ce046442129c97b01f8969fcd545839cf",
+  "results/extension/receipts/n16-final-k1-s101.json.gz": "a337aa43d8d2f0c291fa3007b90749e50a2ce4432043b132ef9a240a57bee5fe",
+  "results/extension/n16-final-k1-s102/progress.jsonl": "29bbdd1c7bbad2bd0017fb713b50811e64de13841ca1171d10165ae25cba01d8",
+  "results/extension/n16-final-k1-s102/summary.json": "d367e7e0eaeb10b76f7f19c8598e4dba007bde05e07f66d32d0c412d800946d8",
+  "results/extension/receipts/n16-final-k1-s102.json.gz": "bca7152ece3b46411e83ebb85801cc0dc11a45783e6c5397f2a708ea7788e769",
+  "results/extension/n16-final-k1-s103/progress.jsonl": "b95bc786e9d50975387cfc7307dfc867947a576de8180f598fa00a6793c34f1b",
+  "results/extension/n16-final-k1-s103/summary.json": "647f9dfe210b0bd1d09f5012aac8979ccf4f17171c2ad5f021f1ea62c7da601d",
+  "results/extension/receipts/n16-final-k1-s103.json.gz": "7aea4619de5f14ca6dc412b87093c20a06b9513cab670530ce93e0fba105d926",
+  "results/extension/n16-final-k1-s104/progress.jsonl": "d57761b4db0e610cd46203ced496d25e51276a55f1268cfddec65462148955ea",
+  "results/extension/n16-final-k1-s104/summary.json": "6288b83a35698e2b347e157e41c27b7d695ab1ff8cfc0273ac0aa21c8beee488",
+  "results/extension/receipts/n16-final-k1-s104.json.gz": "b995a5fba318aed70b9d5e018b0f4d6b6d71ef2e9d7d288931dfb0c39be95ecc",
+  "results/extension/n16-final-k1-s105/progress.jsonl": "65a75d5b0a8e11338259a20207197697dd38748f400e66b40a2139137c5fb82c",
+  "results/extension/n16-final-k1-s105/summary.json": "0085aaa5d4ccebebd2026c02e10f83bd9aaa4f42632d53f14c6f39ea2de2cf9b",
+  "results/extension/receipts/n16-final-k1-s105.json.gz": "231d408debf42b61c3e65987ae7a40e985cfba3d87d5b4d322eba0175d366f38",
+  "results/extension/n16-final-k1-s106/progress.jsonl": "89e68c6658c0f4327ff07aeecd8a4d86eec54d05f974d9efbb70ea16dfa4c084",
+  "results/extension/n16-final-k1-s106/summary.json": "a4ae6f77031e85a4bc1bd8b67fa0957bfdccfaa40d585611e7e158c12dfa0346",
+  "results/extension/receipts/n16-final-k1-s106.json.gz": "f7bb3bbcc5dbd3a4703bbe02c3aafb0ae9fdb6f2bc5f25da7e2d6b36bc32fd6f",
+  "results/extension/n16-final-k1-s107/progress.jsonl": "6891329b1444416c34ddb57e4d9434f73cf3a40b2510581c47bf26b56806c9ef",
+  "results/extension/n16-final-k1-s107/summary.json": "a6e6825ea21ed3d4a337daee87fe4873868dd5679498e9f3239bedeae7a3d543",
+  "results/extension/receipts/n16-final-k1-s107.json.gz": "d5cbe38ec88d877e2a0bf8c18a3ac64de07d2e213588d8b0debbdb0ae40f5f79",
+  "results/extension/n16-future-k1-s101/progress.jsonl": "74f11cd7e45474763553ae013c03b7461ef320b54bfa7ce26554655ea3411bc7",
+  "results/extension/n16-future-k1-s101/summary.json": "7f70e0911d30ee2eb077cbd284c1a72e34418a0d2029324479f51a3665f1e90a",
+  "results/extension/receipts/n16-future-k1-s101.json.gz": "941c18ed328c1e150b1d882aea63b314e5892cf07cc19656facc2a98d8c72a1a",
+  "results/extension/n16-future-k1-s102/progress.jsonl": "13bdcd71cc89ff12f728abaafc9ade73e428c57988c539895eb53cf6035c03f7",
+  "results/extension/n16-future-k1-s102/summary.json": "689b6b2a0861652c71be98ff338b80fcb37be13c83be34a44879805aabc9f0c5",
+  "results/extension/receipts/n16-future-k1-s102.json.gz": "d5f05033e4824cc9ae16902830881d373cf0ec74db0249e2e54cb85d6dfa0b9b",
+  "results/extension/n16-future-k1-s103/progress.jsonl": "245712ed6882d5bc31842e5480bbe96be97738b427b6810363a9fb442e6ddd1e",
+  "results/extension/n16-future-k1-s103/summary.json": "23aebcc23cfa0cb11a9610feb71f3bf87a927c38c74b70bf970c42daa1ab005f",
+  "results/extension/receipts/n16-future-k1-s103.json.gz": "acf7dce1aae39c279f9f0429c1a161dbbee41c2cafdce4053dce011e374e7051",
+  "results/extension/n16-future-k1-s104/progress.jsonl": "14fbcc2e71c984ad154ebee0741511a6dbe2522bdfd97e0dbbf317349b7814b0",
+  "results/extension/n16-future-k1-s104/summary.json": "508c0fb5f5c12a490b5d9892c10d64858331f6e5009a4024b4e16bd9d18840b3",
+  "results/extension/receipts/n16-future-k1-s104.json.gz": "d7143950bc4d29bfe7803c2dfd1ce64c4a801636319f6db1d94c1e768968725d",
+  "results/extension/n16-future-k1-s105/progress.jsonl": "90fc99fa2efee389c678a20b726b112d87c7b6d265dfa00a94086047b8666ebf",
+  "results/extension/n16-future-k1-s105/summary.json": "570aa51940c8ec54a27664a2e453bf3e675913e352f074bcaf7ba7cb4cc3a7de",
+  "results/extension/receipts/n16-future-k1-s105.json.gz": "442db4f4e43ed73779f16e2148eb3f5b81a3abf53f785ae27522e14ab8eb14ba",
+  "results/extension/n16-future-k1-s106/progress.jsonl": "96f53410042c55d8a5707fb98ac7531d2f798877f5f9d23000d5a06e04c33f12",
+  "results/extension/n16-future-k1-s106/summary.json": "5cf2f7038543c8365ce02c4ac3a6232a8f6a9d81b30ba6c235eb98dc213348ab",
+  "results/extension/receipts/n16-future-k1-s106.json.gz": "118d0770c78dbf971bb66ce51b273f6f0c627bcdc69f0d38d4f29480ae8a5c0b",
+  "results/extension/n16-future-k1-s107/progress.jsonl": "13bfa47294f501e4604982ffcda36c47eb45bbf1af46eaf6cd1dae7050de0c64",
+  "results/extension/n16-future-k1-s107/summary.json": "799a8693c8dace6d331cb09bc097ebdd0de31072bb40c4e7e23f40137e0b553c",
+  "results/extension/receipts/n16-future-k1-s107.json.gz": "485a6de7bc256767bd3ebccc9f0fbd0f12137bc4c80fec49caefe3780d53a5ee",
+  "results/freeze.json": "c62151c840c5338c90390721278841a478e64a3f9ab372c7cbfb291f5324e58a",
+  "environment/uv.lock": "78b3ff3f53ab3e244e456ea99eb54abbda89ef0c178fd8b29635c97bf546a82a",
+  "results/extension-run.json": "b512c7367a05eaa71a53c5aa7f22fe1155bf7d3095a3c04589a791ed7c5359bc",
+  "results/extension/progress.jsonl": "e3f78e7b97a2772bdb704f236a7a22b42eb9c244b87c23385cd3c87bb319bc3b",
+  "results/extension-analysis.json": "3662167f7a457292094e6b3aed492f66c65388145d6d97a1c8fe6707b3bc2c64"
+ },
+ "passed": true,
+ "checks_passed": "145 of 145",
+ "corruption_tests_rejected": "15 of 15",
+ "checks": [
+  {
+   "name": "seal: every sealed file matches its sha256",
+   "ok": true,
+   "detail": "8 of 8 match"
+  },
+  {
+   "name": "membership: run directories are exactly the 14 cohort runs",
+   "ok": true,
+   "detail": "14 directories"
+  },
+  {
+   "name": "membership: one receipt per cohort run",
+   "ok": true,
+   "detail": "14 receipts"
+  },
+  {
+   "name": "order: run index lists the 14 runs in seed-then-arm order",
+   "ok": true,
+   "detail": "14 index rows"
+  },
+  {
+   "name": "index: every run returned 0 and none timed out",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split: no development seed in the cohort, development slice holds only development seeds",
+   "ok": true,
+   "detail": "dev seeds seen outside the cohort: [1, 9001, 9002]"
+  },
+  {
+   "name": "n16-final-k1-s101: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-final-k1-s101: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s101: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"final\", \"k\": 1, \"seed\": 101, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-final-k1-s101: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.584 against recomputed 0.584"
+  },
+  {
+   "name": "n16-final-k1-s101: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-final-k1-s101: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy final --k 1 --seed 101 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-final-k1-s101"
+  },
+  {
+   "name": "n16-final-k1-s101: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s101: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s101: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s101: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-future-k1-s101: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s101: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"future\", \"k\": 1, \"seed\": 101, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-future-k1-s101: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.7380000000000001 against recomputed 0.7380000000000001"
+  },
+  {
+   "name": "n16-future-k1-s101: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-future-k1-s101: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy future --k 1 --seed 101 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-future-k1-s101"
+  },
+  {
+   "name": "n16-future-k1-s101: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s101: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s101: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s102: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-final-k1-s102: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s102: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"final\", \"k\": 1, \"seed\": 102, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-final-k1-s102: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.588 against recomputed 0.5880000000000001"
+  },
+  {
+   "name": "n16-final-k1-s102: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-final-k1-s102: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy final --k 1 --seed 102 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-final-k1-s102"
+  },
+  {
+   "name": "n16-final-k1-s102: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s102: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s102: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s102: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-future-k1-s102: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s102: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"future\", \"k\": 1, \"seed\": 102, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-future-k1-s102: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.68 against recomputed 0.68"
+  },
+  {
+   "name": "n16-future-k1-s102: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-future-k1-s102: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy future --k 1 --seed 102 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-future-k1-s102"
+  },
+  {
+   "name": "n16-future-k1-s102: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s102: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s102: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s103: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-final-k1-s103: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s103: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"final\", \"k\": 1, \"seed\": 103, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-final-k1-s103: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.5439999999999999 against recomputed 0.544"
+  },
+  {
+   "name": "n16-final-k1-s103: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-final-k1-s103: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy final --k 1 --seed 103 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-final-k1-s103"
+  },
+  {
+   "name": "n16-final-k1-s103: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s103: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s103: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s103: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-future-k1-s103: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s103: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"future\", \"k\": 1, \"seed\": 103, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-future-k1-s103: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.648 against recomputed 0.648"
+  },
+  {
+   "name": "n16-future-k1-s103: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-future-k1-s103: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy future --k 1 --seed 103 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-future-k1-s103"
+  },
+  {
+   "name": "n16-future-k1-s103: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s103: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s103: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s104: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-final-k1-s104: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s104: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"final\", \"k\": 1, \"seed\": 104, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-final-k1-s104: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.6039999999999999 against recomputed 0.6039999999999999"
+  },
+  {
+   "name": "n16-final-k1-s104: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-final-k1-s104: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy final --k 1 --seed 104 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-final-k1-s104"
+  },
+  {
+   "name": "n16-final-k1-s104: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s104: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s104: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s104: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-future-k1-s104: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s104: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"future\", \"k\": 1, \"seed\": 104, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-future-k1-s104: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.728 against recomputed 0.728"
+  },
+  {
+   "name": "n16-future-k1-s104: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-future-k1-s104: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy future --k 1 --seed 104 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-future-k1-s104"
+  },
+  {
+   "name": "n16-future-k1-s104: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s104: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s104: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s105: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-final-k1-s105: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s105: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"final\", \"k\": 1, \"seed\": 105, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-final-k1-s105: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.506 against recomputed 0.506"
+  },
+  {
+   "name": "n16-final-k1-s105: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-final-k1-s105: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy final --k 1 --seed 105 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-final-k1-s105"
+  },
+  {
+   "name": "n16-final-k1-s105: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s105: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s105: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s105: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-future-k1-s105: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s105: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"future\", \"k\": 1, \"seed\": 105, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-future-k1-s105: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.72 against recomputed 0.72"
+  },
+  {
+   "name": "n16-future-k1-s105: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-future-k1-s105: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy future --k 1 --seed 105 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-future-k1-s105"
+  },
+  {
+   "name": "n16-future-k1-s105: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s105: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s105: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s106: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-final-k1-s106: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s106: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"final\", \"k\": 1, \"seed\": 106, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-final-k1-s106: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.5559999999999999 against recomputed 0.5559999999999999"
+  },
+  {
+   "name": "n16-final-k1-s106: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-final-k1-s106: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy final --k 1 --seed 106 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-final-k1-s106"
+  },
+  {
+   "name": "n16-final-k1-s106: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s106: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s106: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s106: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-future-k1-s106: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s106: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"future\", \"k\": 1, \"seed\": 106, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-future-k1-s106: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.7060000000000001 against recomputed 0.7060000000000001"
+  },
+  {
+   "name": "n16-future-k1-s106: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-future-k1-s106: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy future --k 1 --seed 106 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-future-k1-s106"
+  },
+  {
+   "name": "n16-future-k1-s106: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s106: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s106: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s107: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-final-k1-s107: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s107: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"final\", \"k\": 1, \"seed\": 107, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-final-k1-s107: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.5599999999999999 against recomputed 0.5599999999999999"
+  },
+  {
+   "name": "n16-final-k1-s107: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-final-k1-s107: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy final --k 1 --seed 107 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-final-k1-s107"
+  },
+  {
+   "name": "n16-final-k1-s107: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s107: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-final-k1-s107: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s107: 10 checkpoints at 5,000-step spacing, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "n16-future-k1-s107: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s107: summary identity matches its directory",
+   "ok": true,
+   "detail": "{\"n_bits\": 16, \"strategy\": \"future\", \"k\": 1, \"seed\": 107, \"steps\": 50000, \"eval_every\": 5000, \"eval_episodes\": 50}"
+  },
+  {
+   "name": "n16-future-k1-s107: summary auc, final success and final reward-0 match progress.jsonl",
+   "ok": true,
+   "detail": "auc 0.6839999999999999 against recomputed 0.6839999999999999"
+  },
+  {
+   "name": "n16-future-k1-s107: summary versions match environment/uv.lock",
+   "ok": true,
+   "detail": "{\"stable_baselines3\": \"2.9.2\", \"torch\": \"2.15.0\", \"gymnasium\": \"1.4.0\", \"numpy\": \"2.4.6\"}"
+  },
+  {
+   "name": "n16-future-k1-s107: receipt command carries the protocol arguments",
+   "ok": true,
+   "detail": "--n-bits 16 --strategy future --k 1 --seed 107 --steps 50000 --eval-every 5000 --eval-episodes 50 --out ./results/extension/n16-future-k1-s107"
+  },
+  {
+   "name": "n16-future-k1-s107: receipt input hashes equal the sealed module and lockfile",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s107: receipt exit 0, no timeout, printed summary equals summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n16-future-k1-s107: index seconds equal receipt seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "run record: ran, exit 0, 0 failed runs, every listed output exists and covers all receipts and summaries",
+   "ok": true,
+   "detail": "46 outputs listed"
+  },
+  {
+   "name": "analysis: per-seed rows in cohort order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "analysis: per-seed endpoints and reward-0 means equal the recomputed ones",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "analysis: pairs, mean d, SD, interval, sign-flip p, discordant pairs and mechanism flag match",
+   "ok": true,
+   "detail": "mean d 0.13743, ci95 0.09998 to 0.17488, p 0.015625"
+  },
+  {
+   "name": "analysis: verdict follows the protocol's verdict order",
+   "ok": true,
+   "detail": "recomputed supported, reported supported"
+  },
+  {
+   "name": "reported in the stage notes: positive pairs",
+   "ok": true,
+   "detail": "recomputed 7, reported 7"
+  },
+  {
+   "name": "reported in the stage notes: range of d",
+   "ok": true,
+   "detail": "recomputed (0.092, 0.214), reported (0.092, 0.214)"
+  },
+  {
+   "name": "reported in the stage notes: final endpoint range",
+   "ok": true,
+   "detail": "recomputed (0.506, 0.604), reported (0.506, 0.604)"
+  },
+  {
+   "name": "reported in the stage notes: future endpoint range",
+   "ok": true,
+   "detail": "recomputed (0.648, 0.738), reported (0.648, 0.738)"
+  },
+  {
+   "name": "reported in the stage notes: final reward-0 range",
+   "ok": true,
+   "detail": "recomputed (0.066, 0.077), reported (0.066, 0.077)"
+  },
+  {
+   "name": "reported in the stage notes: future reward-0 range",
+   "ok": true,
+   "detail": "recomputed (0.157, 0.163), reported (0.157, 0.163)"
+  },
+  {
+   "name": "reported in the stage notes: receipt seconds range",
+   "ok": true,
+   "detail": "recomputed (26.8, 34.1), reported (26.8, 34.1)"
+  },
+  {
+   "name": "reported in the stage notes: outputs listed in the run record",
+   "ok": true,
+   "detail": "recomputed 46, reported 46"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap checkpoints 4 and 5 of one run",
+   "rejected": true,
+   "failed_checks": [
+    "n16-future-k1-s104: 10 checkpoints at 5,000-step spacing, in order"
+   ]
+  },
+  {
+   "name": "score change: one success value +0.02",
+   "rejected": true,
+   "failed_checks": [
+    "n16-final-k1-s102: summary auc, final success and final reward-0 match progress.jsonl",
+    "analysis: per-seed endpoints and reward-0 means equal the recomputed ones",
+    "analysis: pairs, mean d, SD, interval, sign-flip p, discordant pairs and mechanism flag match",
+    "reported in the stage notes: range of d"
+   ]
+  },
+  {
+   "name": "score change: one success value +0.02 with the summary auc rewritten to match",
+   "rejected": true,
+   "failed_checks": [
+    "n16-final-k1-s102: receipt exit 0, no timeout, printed summary equals summary.json",
+    "analysis: per-seed endpoints and reward-0 means equal the recomputed ones",
+    "analysis: pairs, mean d, SD, interval, sign-flip p, discordant pairs and mechanism flag match",
+    "reported in the stage notes: range of d"
+   ]
+  },
+  {
+   "name": "membership: drop one checkpoint",
+   "rejected": true,
+   "failed_checks": [
+    "n16-future-k1-s101: 10 checkpoints at 5,000-step spacing, in order",
+    "n16-future-k1-s101: summary auc, final success and final reward-0 match progress.jsonl",
+    "analysis: per-seed endpoints and reward-0 means equal the recomputed ones",
+    "analysis: pairs, mean d, SD, interval, sign-flip p, discordant pairs and mechanism flag match"
+   ]
+  },
+  {
+   "name": "membership: drop one run",
+   "rejected": true,
+   "failed_checks": [
+    "membership: run directories are exactly the 14 cohort runs",
+    "n16-future-k1-s107: 10 checkpoints at 5,000-step spacing, in order",
+    "n16-future-k1-s107: success values are counts out of 50 episodes, reward-0 fractions out of 1,024",
+    "n16-future-k1-s107: summary identity matches its directory"
+   ]
+  },
+  {
+   "name": "membership: add a development-seed run to the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "membership: run directories are exactly the 14 cohort runs",
+    "split: no development seed in the cohort, development slice holds only development seeds"
+   ]
+  },
+  {
+   "name": "label flip: exchange the final and future runs of one seed",
+   "rejected": true,
+   "failed_checks": [
+    "n16-final-k1-s103: summary identity matches its directory",
+    "n16-final-k1-s103: receipt command carries the protocol arguments",
+    "n16-final-k1-s103: index seconds equal receipt seconds",
+    "n16-future-k1-s103: summary identity matches its directory"
+   ]
+  },
+  {
+   "name": "label flip: swap only the progress files of one seed's arms",
+   "rejected": true,
+   "failed_checks": [
+    "n16-final-k1-s105: summary auc, final success and final reward-0 match progress.jsonl",
+    "n16-future-k1-s105: summary auc, final success and final reward-0 match progress.jsonl",
+    "analysis: per-seed endpoints and reward-0 means equal the recomputed ones",
+    "analysis: pairs, mean d, SD, interval, sign-flip p, discordant pairs and mechanism flag match"
+   ]
+  },
+  {
+   "name": "label flip: summary strategy edited",
+   "rejected": true,
+   "failed_checks": [
+    "n16-final-k1-s106: summary identity matches its directory",
+    "n16-final-k1-s106: receipt exit 0, no timeout, printed summary equals summary.json"
+   ]
+  },
+  {
+   "name": "reorder: analysis rows shifted against their seeds",
+   "rejected": true,
+   "failed_checks": [
+    "analysis: per-seed endpoints and reward-0 means equal the recomputed ones"
+   ]
+  },
+  {
+   "name": "score change: reported mean d +0.01",
+   "rejected": true,
+   "failed_checks": [
+    "analysis: pairs, mean d, SD, interval, sign-flip p, discordant pairs and mechanism flag match"
+   ]
+  },
+  {
+   "name": "label flip: reported verdict changed to tie",
+   "rejected": true,
+   "failed_checks": [
+    "analysis: verdict follows the protocol's verdict order"
+   ]
+  },
+  {
+   "name": "reorder: swap the first two rows of the run index",
+   "rejected": true,
+   "failed_checks": [
+    "order: run index lists the 14 runs in seed-then-arm order"
+   ]
+  },
+  {
+   "name": "hash: receipt input hash of the training module changed",
+   "rejected": true,
+   "failed_checks": [
+    "n16-future-k1-s102: receipt input hashes equal the sealed module and lockfile"
+   ]
+  },
+  {
+   "name": "hash: sealed training module digest differs from the seal",
+   "rejected": true,
+   "failed_checks": [
+    "seal: every sealed file matches its sha256"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.13742857142857148,
+  "per_seed_d": {
+   "101": 0.15400000000000014,
+   "102": 0.09199999999999997,
+   "103": 0.10399999999999998,
+   "104": 0.12400000000000011,
+   "105": 0.21399999999999997,
+   "106": 0.15000000000000013,
+   "107": 0.124
+  },
+  "per_run_endpoint": {
+   "n16-final-k1-s101": 0.584,
+   "n16-future-k1-s101": 0.7380000000000001,
+   "n16-final-k1-s102": 0.5880000000000001,
+   "n16-future-k1-s102": 0.68,
+   "n16-final-k1-s103": 0.544,
+   "n16-future-k1-s103": 0.648,
+   "n16-final-k1-s104": 0.6039999999999999,
+   "n16-future-k1-s104": 0.728,
+   "n16-final-k1-s105": 0.506,
+   "n16-future-k1-s105": 0.72,
+   "n16-final-k1-s106": 0.5559999999999999,
+   "n16-future-k1-s106": 0.7060000000000001,
+   "n16-final-k1-s107": 0.5599999999999999,
+   "n16-future-k1-s107": 0.6839999999999999
+  },
+  "per_run_reward0_mean": {
+   "n16-final-k1-s101": 0.0771484375,
+   "n16-future-k1-s101": 0.158203125,
+   "n16-final-k1-s102": 0.066015625,
+   "n16-future-k1-s102": 0.15673828125,
+   "n16-final-k1-s103": 0.07265625,
+   "n16-future-k1-s103": 0.16044921875,
+   "n16-final-k1-s104": 0.07333984375,
+   "n16-future-k1-s104": 0.16103515625,
+   "n16-final-k1-s105": 0.07216796875,
+   "n16-future-k1-s105": 0.1572265625,
+   "n16-final-k1-s106": 0.07119140625,
+   "n16-future-k1-s106": 0.16298828125,
+   "n16-final-k1-s107": 0.07509765625,
+   "n16-future-k1-s107": 0.15654296875
+  },
+  "sd_diff": 0.04049220971519149,
+  "ci95": [
+   0.09997817434903485,
+   0.17487896850810813
+  ],
+  "sign_flip_p": 0.015625,
+  "discordant_pairs": 7,
+  "positive_pairs": 7,
+  "mechanism_check_all_seeds": true,
+  "meets_target": true,
+  "verdict": "supported"
+ }
+}

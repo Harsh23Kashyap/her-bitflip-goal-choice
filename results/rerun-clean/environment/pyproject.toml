@@ -1,0 +1,15 @@
+[project]
+name = "her-bitflip-env"
+version = "0.1.0"
+description = "Pinned environment for the HER bit-flipping reproduction"
+requires-python = "==3.11.*"
+dependencies = [
+  "stable-baselines3==2.9.2",
+  "gymnasium==1.4.0",
+  "torch==2.15.0",
+  "numpy==2.4.6",
+  "pytest==9.2.0",
+]
+
+[tool.uv]
+package = false

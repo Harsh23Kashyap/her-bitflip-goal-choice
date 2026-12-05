@@ -1,0 +1,31 @@
+{
+ "ordering_shown": true,
+ "none_final_success": 0.0,
+ "her_final_success": [
+  1.0,
+  0.96
+ ],
+ "her_auc": [
+  0.5599999999999999,
+  0.554
+ ],
+ "sd_auc_observed": 0.00424264068711921,
+ "sd_auc_used": 0.05,
+ "sd_diff_assumed": 0.07071067811865477,
+ "mde_paired_t_alpha05_power80": {
+  "5": 0.1175,
+  "6": 0.1008,
+  "7": 0.0896,
+  "8": 0.0815,
+  "9": 0.0753,
+  "10": 0.0703,
+  "11": 0.0662,
+  "12": 0.0628
+ },
+ "margin": 0.1,
+ "smallest_cohort_with_mde_at_most_margin": 7,
+ "her_auc_headroom": [
+  0.44000000000000006,
+  0.44599999999999995
+ ]
+}

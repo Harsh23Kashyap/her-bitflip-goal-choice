@@ -1,0 +1,173 @@
+{
+ "label": "clean rerun",
+ "environment": "the locked environment/.venv linked into the copy, not rebuilt (Python 3.11.15, stable-baselines3 2.9.2, torch 2.15.0, gymnasium 1.4.0, numpy 2.4.6); bytecode off in the driver and in every run: PYTHONDONTWRITEBYTECODE=1 and PYTHONPYCACHEPREFIX set to a path that never exists, so no .pyc was read or written; the sealed runner's own child environment otherwise unchanged",
+ "root": "results/rerun-clean (byte-identical copy of the 8 sealed files and results/freeze.json)",
+ "started": "2026-12-02T00:09:31+0530",
+ "finished": "2026-12-02T00:19:06+0530",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python -B ./scripts/rerun_clean.py",
+  "cd . && PYTHONPYCACHEPREFIX=/nonexistent-pyc environment/.venv/bin/python -B validate/compare_rerun.py"
+ ],
+ "compared": [
+  "results/extension/<run>/progress.jsonl: success and reward0_fraction at each of 10 checkpoints",
+  "results/extension/<run>/summary.json: every field except wall_seconds",
+  "per-run endpoint (mean success over 10 checkpoints), 14 runs",
+  "results/extension-analysis.json: every field, including verdict",
+  "validator verdict recomputed from both directories"
+ ],
+ "excluded_fields": [
+  "wall_s",
+  "wall_seconds",
+  "receipt and index seconds",
+  "receipt cmd, cwd and input paths (root differs)"
+ ],
+ "tolerances": {
+  "per_run_endpoint_abs": 0.02,
+  "verdict": "unchanged"
+ },
+ "matched": true,
+ "differences": [],
+ "rerun_checks_passed": "137 of 137",
+ "exact": {
+  "runs_identical": "14 of 14",
+  "analysis_identical": true,
+  "max_endpoint_abs_diff": 0.0
+ },
+ "verdict": {
+  "first": "supported",
+  "rerun": "supported",
+  "sealed_analysis_rerun": "supported"
+ },
+ "primary_endpoint": {
+  "first": 0.13742857142857148,
+  "rerun": 0.13742857142857148
+ },
+ "per_run": [
+  {
+   "run": "n16-final-k1-s101",
+   "endpoint_first": 0.584,
+   "endpoint_rerun": 0.584,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 27.542,
+   "seconds_rerun": 53.763
+  },
+  {
+   "run": "n16-future-k1-s101",
+   "endpoint_first": 0.7380000000000001,
+   "endpoint_rerun": 0.7380000000000001,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 27.097,
+   "seconds_rerun": 42.255
+  },
+  {
+   "run": "n16-final-k1-s102",
+   "endpoint_first": 0.5880000000000001,
+   "endpoint_rerun": 0.5880000000000001,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 26.822,
+   "seconds_rerun": 57.1
+  },
+  {
+   "run": "n16-future-k1-s102",
+   "endpoint_first": 0.68,
+   "endpoint_rerun": 0.68,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 27.469,
+   "seconds_rerun": 40.221
+  },
+  {
+   "run": "n16-final-k1-s103",
+   "endpoint_first": 0.544,
+   "endpoint_rerun": 0.544,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 28.053,
+   "seconds_rerun": 31.172
+  },
+  {
+   "run": "n16-future-k1-s103",
+   "endpoint_first": 0.648,
+   "endpoint_rerun": 0.648,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 29.852,
+   "seconds_rerun": 30.467
+  },
+  {
+   "run": "n16-final-k1-s104",
+   "endpoint_first": 0.6039999999999999,
+   "endpoint_rerun": 0.6039999999999999,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 28.728,
+   "seconds_rerun": 34.074
+  },
+  {
+   "run": "n16-future-k1-s104",
+   "endpoint_first": 0.728,
+   "endpoint_rerun": 0.728,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 29.344,
+   "seconds_rerun": 46.651
+  },
+  {
+   "run": "n16-final-k1-s105",
+   "endpoint_first": 0.506,
+   "endpoint_rerun": 0.506,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 30.6,
+   "seconds_rerun": 43.764
+  },
+  {
+   "run": "n16-future-k1-s105",
+   "endpoint_first": 0.72,
+   "endpoint_rerun": 0.72,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 30.465,
+   "seconds_rerun": 36.761
+  },
+  {
+   "run": "n16-final-k1-s106",
+   "endpoint_first": 0.5559999999999999,
+   "endpoint_rerun": 0.5559999999999999,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 34.061,
+   "seconds_rerun": 45.402
+  },
+  {
+   "run": "n16-future-k1-s106",
+   "endpoint_first": 0.7060000000000001,
+   "endpoint_rerun": 0.7060000000000001,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 33.093,
+   "seconds_rerun": 33.759
+  },
+  {
+   "run": "n16-final-k1-s107",
+   "endpoint_first": 0.5599999999999999,
+   "endpoint_rerun": 0.5599999999999999,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 28.313,
+   "seconds_rerun": 40.409
+  },
+  {
+   "run": "n16-future-k1-s107",
+   "endpoint_first": 0.6839999999999999,
+   "endpoint_rerun": 0.6839999999999999,
+   "abs_diff": 0.0,
+   "checkpoints_and_summary_identical": true,
+   "seconds_first": 30.537,
+   "seconds_rerun": 38.92
+  }
+ ]
+}

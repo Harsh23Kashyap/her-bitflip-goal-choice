@@ -1,0 +1,29 @@
+{
+ "pairs": [
+  {"name": "light primary text on page", "fg": "#1c2120", "bg": "#f4f5f2", "kind": "text"},
+  {"name": "light secondary text on page", "fg": "#48514e", "bg": "#f4f5f2", "kind": "text"},
+  {"name": "light muted text on panel", "fg": "#56605c", "bg": "#fbfbf9", "kind": "text"},
+  {"name": "light primary text on panel", "fg": "#1c2120", "bg": "#fbfbf9", "kind": "text"},
+  {"name": "light lamp ink (future arm labels) on panel", "fg": "#2a6c79", "bg": "#fbfbf9", "kind": "text"},
+  {"name": "light lamp ink on page", "fg": "#2a6c79", "bg": "#f4f5f2", "kind": "text"},
+  {"name": "light link on page", "fg": "#2a6c79", "bg": "#f4f5f2", "kind": "text"},
+  {"name": "light lamp fill (future cells, bars) on panel", "fg": "#3d8c9c", "bg": "#fbfbf9", "kind": "ui"},
+  {"name": "light graphite fill (final cells, bars) on panel", "fg": "#6a7370", "bg": "#fbfbf9", "kind": "ui"},
+  {"name": "light cell outline on panel", "fg": "#7d8683", "bg": "#fbfbf9", "kind": "ui"},
+  {"name": "light target line on panel", "fg": "#1c2120", "bg": "#fbfbf9", "kind": "ui"},
+  {"name": "light text on selected seed button", "fg": "#ffffff", "bg": "#2a6c79", "kind": "text"},
+  {"name": "light focus ring on page", "fg": "#2a6c79", "bg": "#f4f5f2", "kind": "ui"},
+  {"name": "dark primary text on page", "fg": "#e6eae7", "bg": "#151917", "kind": "text"},
+  {"name": "dark secondary text on page", "fg": "#b6bfbb", "bg": "#151917", "kind": "text"},
+  {"name": "dark muted text on panel", "fg": "#a3aca8", "bg": "#1d2220", "kind": "text"},
+  {"name": "dark primary text on panel", "fg": "#e6eae7", "bg": "#1d2220", "kind": "text"},
+  {"name": "dark lamp ink on panel", "fg": "#7fc3d0", "bg": "#1d2220", "kind": "text"},
+  {"name": "dark lamp ink on page", "fg": "#7fc3d0", "bg": "#151917", "kind": "text"},
+  {"name": "dark lamp fill on panel", "fg": "#4fa6b6", "bg": "#1d2220", "kind": "ui"},
+  {"name": "dark graphite fill on panel", "fg": "#8e9894", "bg": "#1d2220", "kind": "ui"},
+  {"name": "dark cell outline on panel", "fg": "#7b8581", "bg": "#1d2220", "kind": "ui"},
+  {"name": "dark target line on panel", "fg": "#e6eae7", "bg": "#1d2220", "kind": "ui"},
+  {"name": "dark text on selected seed button", "fg": "#10201f", "bg": "#7fc3d0", "kind": "text"},
+  {"name": "dark focus ring on page", "fg": "#7fc3d0", "bg": "#151917", "kind": "ui"}
+ ]
+}

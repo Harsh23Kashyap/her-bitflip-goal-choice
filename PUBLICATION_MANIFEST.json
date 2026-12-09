@@ -184,5 +184,5 @@
   "website/tools/check_export.py": "22119e89243f298f2fe4826240b3685df7ffd470d027148b80d6b575289139e6",
   "website/tools/check_text_columns.mjs": "207762c4929be497aaabab5449e1856287fe8118a3f121e258d98046b4c56e06",
   "website/tsconfig.json": "24d472718df07f65d8cbebe7ea2462276ec309992bf73570b922a7dbab8576d9",
-  "website/vite.config.ts": "407b68b9750ce3756c8faa6354f09863f1df544f55a2cf5a1815e2e16163bbbb"
+  "website/vite.config.ts": "1b9b45f1d4f34b01959aae1a3e6251ccc27cda4a31690a8ec45362c7630859c9"
 }
